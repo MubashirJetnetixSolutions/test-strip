@@ -1,0 +1,6 @@
+{
+  "name": "Test Strip — Inventory & Analytics Suite",
+  "description": "Test Strip management dashboard for products, clients, couriers, purchases, and account security.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
